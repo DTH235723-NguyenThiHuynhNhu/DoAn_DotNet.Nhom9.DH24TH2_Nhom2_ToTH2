@@ -1,0 +1,141 @@
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form1.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form2.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form3.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form4.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form1.resources
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form2.resources
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form3.resources
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form4.resources
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\DoAn.Net\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.pdb
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe.config
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.pdb
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.AssemblyReference.cache
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe.config
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form1.resources
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form2.resources
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form3.resources
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form4.resources
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Properties.Resources.resources
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.GenerateResource.cache
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.CoreCompileInputs.cache
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe
+D:\code\dot.net\thuoc nong duoc\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe.config
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form1.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form2.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form3.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form4.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.pdb
+C:\Users\ADMIN\Downloads\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form5.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.AssemblyReference.cache
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe.config
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form1.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form2.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form3.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form4.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Properties.Resources.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.GenerateResource.cache
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.csproj.CoreCompileInputs.cache
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.exe
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc nong duoc.pdb
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc_nong_duoc.Form5.resources
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe.config
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.exe
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\thuoc nong duoc.pdb
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\BouncyCastle.Crypto.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\BouncyCastle.Cryptography.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Google.Protobuf.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Compression.LZ4.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Hash.xxHash.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Options.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\MySql.Data.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Renci.SshNet.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Buffers.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Collections.Immutable.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.ComponentModel.Annotations.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.IO.Pipelines.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Memory.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Numerics.Vectors.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\ZstdSharp.dll
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\BouncyCastle.Cryptography.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Google.Protobuf.pdb
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Google.Protobuf.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Compression.LZ4.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\K4os.Hash.xxHash.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Options.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\MySql.Data.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\Renci.SshNet.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Buffers.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Collections.Immutable.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.IO.Pipelines.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Memory.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Numerics.Vectors.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\code\dot.net\thuoc nong duoc (1)\thuoc nong duoc\thuoc nong duoc\obj\Debug\thuoc no.284D9B16.Up2Date
